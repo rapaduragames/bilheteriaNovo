@@ -1,0 +1,16 @@
+C:\Users\aluno\source\repos\bilheteria\bilheteria\bin\Debug\net8.0-windows\bilheteria.exe
+C:\Users\aluno\source\repos\bilheteria\bilheteria\bin\Debug\net8.0-windows\bilheteria.deps.json
+C:\Users\aluno\source\repos\bilheteria\bilheteria\bin\Debug\net8.0-windows\bilheteria.runtimeconfig.json
+C:\Users\aluno\source\repos\bilheteria\bilheteria\bin\Debug\net8.0-windows\bilheteria.dll
+C:\Users\aluno\source\repos\bilheteria\bilheteria\bin\Debug\net8.0-windows\bilheteria.pdb
+C:\Users\aluno\source\repos\bilheteria\bilheteria\obj\Debug\net8.0-windows\bilheteria.Form1.resources
+C:\Users\aluno\source\repos\bilheteria\bilheteria\obj\Debug\net8.0-windows\bilheteria.csproj.GenerateResource.cache
+C:\Users\aluno\source\repos\bilheteria\bilheteria\obj\Debug\net8.0-windows\bilheteria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aluno\source\repos\bilheteria\bilheteria\obj\Debug\net8.0-windows\bilheteria.AssemblyInfoInputs.cache
+C:\Users\aluno\source\repos\bilheteria\bilheteria\obj\Debug\net8.0-windows\bilheteria.AssemblyInfo.cs
+C:\Users\aluno\source\repos\bilheteria\bilheteria\obj\Debug\net8.0-windows\bilheteria.csproj.CoreCompileInputs.cache
+C:\Users\aluno\source\repos\bilheteria\bilheteria\obj\Debug\net8.0-windows\bilheteria.dll
+C:\Users\aluno\source\repos\bilheteria\bilheteria\obj\Debug\net8.0-windows\refint\bilheteria.dll
+C:\Users\aluno\source\repos\bilheteria\bilheteria\obj\Debug\net8.0-windows\bilheteria.pdb
+C:\Users\aluno\source\repos\bilheteria\bilheteria\obj\Debug\net8.0-windows\bilheteria.genruntimeconfig.cache
+C:\Users\aluno\source\repos\bilheteria\bilheteria\obj\Debug\net8.0-windows\ref\bilheteria.dll
